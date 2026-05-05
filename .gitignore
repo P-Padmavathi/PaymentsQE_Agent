@@ -1,0 +1,33 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/.env
+backend/*.egg-info/
+backend/dist/
+backend/build/
+
+# Storage (runtime artifacts — not source)
+backend/storage/
+backend/db/db.json
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Dev server PID files
+.backend.pid
+.frontend.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
